@@ -24,3 +24,6 @@
 
 ## Mobile View
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/Mobile.jpg)
+
+
+### Video Explaining the set up - https://youtu.be/TVt9e_3o3jM
