@@ -27,6 +27,7 @@
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/allthing.JPG)
 ## Mobile View
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/Mobile.jpg)
+## Observations:
+The readings by the sensors is not correct because they have not been calibrated so no analysis is possible on these readings.
 
-
-### Video Explaining the set up - https://youtu.be/TVt9e_3o3jM
+### Video Explaining the setup - https://youtu.be/TVt9e_3o3jM
