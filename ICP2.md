@@ -21,7 +21,10 @@
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/lightthing.JPG)
 ## Update on thingspeak
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/lightchart.JPG)
-
+## Combining all the sensors together
+![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/all%20reading.JPG)
+## sending all sensors' data together to thingspeak
+![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/allthing.JPG)
 ## Mobile View
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/Mobile.jpg)
 
