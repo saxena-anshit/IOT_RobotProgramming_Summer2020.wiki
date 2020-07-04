@@ -3,13 +3,17 @@ We were tasked with controlling a stop light (made of LEDs) using the Node Red d
 
 # Team Members
 Anshit Saxena
+
 Jarar Bangash
+
 Sushant Acharya
+
 Emmanuel Lagamon
 
 
 # Set-Up Picture
 
+![](https://drive.google.com/file/d/18PpCYuFpp2S9xwCgXNv24cjREMqyK7--/view?usp=sharing)
 https://drive.google.com/file/d/18PpCYuFpp2S9xwCgXNv24cjREMqyK7--/view?usp=sharing
 
 # Video Link
