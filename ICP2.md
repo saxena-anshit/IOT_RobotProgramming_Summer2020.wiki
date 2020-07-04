@@ -1,5 +1,10 @@
 # Objectives:
 ### Create your own weather station to monitor House temperature
+# Team Members
+### Anshit Saxena
+### Jarar Bangash
+### Sushant Acharya
+### Emmanuel Lagamon
 ## Circuit Set Up
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP2/Screenshots/SetUp.jpg)
 ## Readings of the temperature sensor
