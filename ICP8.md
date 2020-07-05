@@ -21,3 +21,5 @@ The purpose of the range node is to linearly scale an input value. To demonstrat
 ## RBE Node
 The RBE (Report by exception) node passes data only when it has been changed. This works on both number and string. For the demonstration, we had two inject nodes with different values. Both these inject nodes were then connected to a RBE node. The RBE node had the condition to block the msg.payload unless the value changed. This node was then connected to a debug node to print out the result. With this demonstration, if we injected the same inject node in succession, it would only print out once then block the subsequent injection unless it was changed.
 ![](https://github.com/ayrahca007/cs-490-IoT/blob/master/ICP%208/Screenshot/Range%20Node.PNG)
+
+### video - https://youtu.be/ncNlK7IOX30
