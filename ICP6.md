@@ -9,5 +9,8 @@
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP6/Screenshots/MIT.jpg)
 ## App 
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/ICP6/Screenshots/app.jpg)
+## Sensor Data with Notification
+
 
 ### Video Explaining the set up - https://youtu.be/dLzWrwEG6lU
+### Video for Sensor Data and Notification with setup - https://youtu.be/DnDs7caRElw
