@@ -31,6 +31,7 @@ The Adafruit Dashboard allows you to visualize data that we received from variou
 
 ## Process
 For the project we first started on the circuit. The circuit portion was easy as it consisted of the things we did in the previous ICPs. We started with interfacing the Raspberry Pi and Arduino. Then we connected the various sensors(temperature, humidity) and Bluetooth module with the Arduino. With everything set up, we simultaneously started working on the code for Arduino, MIT app inventor and Adafruit. With everything set up, we uploaded the code to Arduino. We were able to see the outputs in the serial monitor. We pulled the data from the serial monitor to the Raspberry Pi and then visualized it in the Adafruit. Simultaneously, we were able to connect with the Bluetooth module using our MIT companion app and see the data from the sensors in the smartphone.    
+
 ## Screenshots
 ### Adafruit Visualization
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/Project%20Based%20Exam/Screenshots/Adafruit%20SS.PNG)
@@ -41,14 +42,32 @@ For the project we first started on the circuit. The circuit portion was easy as
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/Project%20Based%20Exam/Screenshots/Arduino%20Sensor%20connections.jpg)
 ### ThingSpeak Visualizations
 ![](https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020/blob/master/Project%20Based%20Exam/Screenshots/Screenshot_20200705-212607.jpg)
-## Challenges faced
-The project had its fair share of problems and issues that we had to deal with. The main problem we faced was we were not able to work together physically due to the social distancing situation. That would have made things easier. In addition to that we all lacked all the hardware requirements and the complete set of equipment were divided among the various members. The Bluetooth and WiFi module were giving us issues all along. We decided to bypass the WiFi module altogether and integrate Arduino with raspberry pi as a work around.
+
+
+
+## Challenges Faced
+The project had its fair share of problems and issues that we had to deal with. The main problem we faced was we were not able to work together physically due to the social distancing situation, as working together closely would have sped up the process, as well as using the same equipment at the same time.
+
+In addition to that we all lacked all the hardware requirements and the complete set of equipment were divided among the various members. The Bluetooth and WiFi module were giving us issues all along. While the WiFi module caused us the same problems as it had in ICP’s 2, 3 and 6, which we collectively solved again quicker, we had different bluetooth modules between us which made collective work more difficult. In addition, some of our bluetooth modules were faulty or did not connect to the Arduino at all.
+
 The coding portion was relatively easier with just minor issues setting us back. We made use of various online resources to solve it.
 
-### Video Links
+## Video Links
 
 Video for MIT app - https://drive.google.com/file/d/10gXDbgDqeh1HtwKM735snf0mC1iFIgVC/view?usp=sharing
 
 Video for adafruit visualization - 
 
+Video 1
+https://drive.google.com/file/d/198v6cB1NW0H4_vGpzfDihfNQ2co5koV4/view?usp=sharing
+
+Video 2 
+https://drive.google.com/file/d/19GrTJ3CWY4vOrqutjOMujBxUjivtzeU6/view?usp=sharing
+
+Video 3
+https://drive.google.com/file/d/19LhYwRS3Z1UX-Lw67kxXk5oVwjF7Ow-S/view?usp=sharing
+
+
 Video for thingspeak visualization - 
+https://drive.google.com/file/d/1EyuWs8hx16WfYh5m8WuiYh2SUqKtCgc5/view?usp=sharing
+
