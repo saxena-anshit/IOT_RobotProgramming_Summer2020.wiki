@@ -3,10 +3,10 @@
 Adafruit Visualization of the IoT sensors for professional looks
 
 ## Team Members
-* Jarar Bangash
-* Emmanuel Lagamon
-* Sushant Acharya
-* Anshit Saxena
+* Jarar Bangash - 
+* Emmanuel Lagamon - 
+* Sushant Acharya - 
+* Anshit Saxena - 
 
 ## Tasks
 
