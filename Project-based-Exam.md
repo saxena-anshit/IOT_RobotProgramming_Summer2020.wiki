@@ -3,10 +3,18 @@
 Adafruit Visualization of the IoT sensors for professional looks
 
 ## Team Members
-* Jarar Bangash - 
-* Emmanuel Lagamon - 
-* Sushant Acharya - 
-* Anshit Saxena - 
+* Jarar Bangash - https://github.com/Jarar14/IoT-Robotics-CS490
+* Emmanuel Lagamon - https://github.com/Exl111/ECE5590
+* Sushant Acharya - https://github.com/ayrahca007/cs-490-IoT
+* Anshit Saxena - https://github.com/saxena-anshit/IOT_RobotProgramming_Summer2020
+
+## Roles and Responsibilities
+| Team members | Responsibilities |
+| ------------ | -------------- |
+| Jarar Bangash | Communicating with thingspeak and helping out with the communication with adafruit |
+| Emmanuel Lagamon | Communicating with adafruit using raspberry pi and visualization | 
+| Sushant Acharya | Helping out with Thingspeak and adafruit and making the report |
+| Anshit Saxena | Scripting, MIT App Inventor, and making the report |
 
 ## Tasks
 
