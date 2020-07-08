@@ -54,20 +54,4 @@ The coding portion was relatively easier with just minor issues setting us back.
 
 ## Video Links
 
-Video for MIT app - https://drive.google.com/file/d/10gXDbgDqeh1HtwKM735snf0mC1iFIgVC/view?usp=sharing
-
-Video for adafruit visualization - 
-
-Video 1
-https://drive.google.com/file/d/198v6cB1NW0H4_vGpzfDihfNQ2co5koV4/view?usp=sharing
-
-Video 2 
-https://drive.google.com/file/d/19GrTJ3CWY4vOrqutjOMujBxUjivtzeU6/view?usp=sharing
-
-Video 3
-https://drive.google.com/file/d/19LhYwRS3Z1UX-Lw67kxXk5oVwjF7Ow-S/view?usp=sharing
-
-
-Video for thingspeak visualization - 
-https://drive.google.com/file/d/1EyuWs8hx16WfYh5m8WuiYh2SUqKtCgc5/view?usp=sharing
-
+https://drive.google.com/file/d/1hi-E7rB5Nt01-ImkKPyupTbnz3UwLW0D/view?usp=sharing
