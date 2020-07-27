@@ -34,4 +34,4 @@ Adafruit Visualization of the IoT sensors for professional looks
 ## Challenges Faced
 
 ## Video Links
-![](https://drive.google.com/file/d/1EYLrh1swJbcioXcEcJgLoB99g6Krfzfz/view?usp=sharing)
+![](https://github.com/Exl111/ECE5590/blob/master/Exam%202/20200726_212630.jpg)
